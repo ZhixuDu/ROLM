@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rolm"
+version = "0.1.0"
+description = "Read Once, Loop Many: fast long-context decoding for looped language models"
+readme = "README.md"
+license = "Apache-2.0"
+license-files = ["LICENSE", "THIRD_PARTY.md"]
+requires-python = ">=3.10"
+dependencies = ["torch>=2.6", "triton>=3.2"]
+
+[project.urls]
+Homepage = "https://zhixudu.github.io/projects/rolm/"
+Repository = "https://github.com/ZhixuDu/ROLM"
+
+[project.optional-dependencies]
+vllm = ["vllm==0.14.1"]
+benchmarks = ["datasets", "numpy", "rouge", "scipy"]
+test = ["pytest"]
+
+# vLLM loads this function in every process that it starts, so `vllm serve` works without any code
+[project.entry-points."vllm.general_plugins"]
+rolm = "rolm.vllm:plugin"
+
+[tool.setuptools]
+packages = ["rolm", "rolm.vllm", "rolm.baselines"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = ["gpu: needs a CUDA GPU", "engine: starts vLLM and downloads a model"]

@@ -1,0 +1,44 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper."
+title: "ROLM: code for Read Once, Loop Many"
+type: software
+license: Apache-2.0
+version: 0.1.0
+repository-code: "https://github.com/ZhixuDu/ROLM"
+url: "https://zhixudu.github.io/projects/rolm/"
+authors:
+  - family-names: "Du"
+    given-names: "Zhixu"
+  - family-names: "Cheng"
+    given-names: "Yuhan"
+  - family-names: "Ye"
+    given-names: "Hancheng"
+  - family-names: "Li"
+    given-names: "Dongting"
+  - family-names: "Ma"
+    given-names: "Mingyuan"
+  - family-names: "Li"
+    given-names: "Hai (Helen)"
+  - family-names: "Chen"
+    given-names: "Yiran"
+preferred-citation:
+  type: article
+  title: "Read Once, Loop Many: Fast Long-Context Decoding for Looped Language Models"
+  authors:
+    - family-names: "Du"
+      given-names: "Zhixu"
+    - family-names: "Cheng"
+      given-names: "Yuhan"
+    - family-names: "Ye"
+      given-names: "Hancheng"
+    - family-names: "Li"
+      given-names: "Dongting"
+    - family-names: "Ma"
+      given-names: "Mingyuan"
+    - family-names: "Li"
+      given-names: "Hai (Helen)"
+    - family-names: "Chen"
+      given-names: "Yiran"
+  year: 2026
+  journal: "arXiv preprint"
+  url: "https://zhixudu.github.io/projects/rolm/"

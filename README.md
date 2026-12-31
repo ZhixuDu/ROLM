@@ -6,7 +6,7 @@
 
 [Zhixu Du](https://zhixudu.github.io), Yuhan Cheng, Hancheng Ye, Dongting Li, Mingyuan Ma, Hai (Helen) Li, Yiran Chen
 
-![arXiv](https://img.shields.io/badge/arXiv-coming_soon-lightgrey?style=flat-square)
+[![arXiv](https://img.shields.io/badge/arXiv-2612.46794-b31b1b?style=flat-square)](https://arxiv.org/abs/2612.46794)
 [![Project page](https://img.shields.io/badge/Project-page-1f6feb?style=flat-square)](https://zhixudu.github.io/projects/rolm/)
 [![vLLM](https://img.shields.io/badge/vLLM-0.14.1-30a14e?style=flat-square)](https://github.com/vllm-project/vllm)
 [![License: Apache-2.0](https://img.shields.io/badge/License-Apache--2.0-yellow?style=flat-square)](LICENSE)
@@ -23,7 +23,7 @@ ROLM treats chunks of the context as the experts of a mixture-of-experts layer. 
 
 ## News
 
-- **[2026/12]** Code and preprint released. The arXiv link follows soon.
+- **[2026/12]** Code released. Paper on [arXiv](https://arxiv.org/abs/2612.46794).
 
 ## Contents
 
@@ -274,11 +274,11 @@ assets/            figures of the paper
 If you find ROLM useful, please cite:
 
 ```bibtex
-@misc{du2026rolm,
-  title  = {Read Once, Loop Many: Fast Long-Context Decoding for Looped Language Models},
-  author = {Du, Zhixu and Cheng, Yuhan and Ye, Hancheng and Li, Dongting and Ma, Mingyuan and Li, Hai (Helen) and Chen, Yiran},
-  year   = {2026},
-  url    = {https://zhixudu.github.io/projects/rolm/}
+@article{du2026rolm,
+  title   = {Read Once, Loop Many: Fast Long-Context Decoding for Looped Language Models},
+  author  = {Du, Zhixu and Cheng, Yuhan and Ye, Hancheng and Li, Dongting and Ma, Mingyuan and Li, Hai (Helen) and Chen, Yiran},
+  journal = {arXiv preprint arXiv:2612.46794},
+  year    = {2026}
 }
 ```
 
